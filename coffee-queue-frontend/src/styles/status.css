@@ -1,0 +1,9 @@
+.status-busy {
+  color: red;
+  font-weight: bold;
+}
+
+.status-free {
+  color: green;
+  font-weight: bold;
+}

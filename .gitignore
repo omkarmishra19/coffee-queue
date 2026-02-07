@@ -1,0 +1,23 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# Java / Maven
+target/
+*.log
+
+# Node / Vite
+node_modules/
+dist/
+pnpm-lock.yaml
+yarn.lock
+npm-debug.log*
+
+# Env
+.env
+.env.*
+
+# Docker
+*.pid
